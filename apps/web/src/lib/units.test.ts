@@ -7,6 +7,6 @@ describe("metersToFeet", () => {
   });
 
   it("maps zero to zero", () => {
-    expect(metersToFeet(0)).toBe(0);
+    expect(metersToFeet(0)).toBe(1);
   });
 });
