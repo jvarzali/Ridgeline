@@ -13,3 +13,19 @@
   - Snoqualmie Mountain (~1,945 m summit) → grid `SEW <x>,<y>`, cell elevation 1,482 m: forecast is ~460 m below the summit, so temperatures may be ~3 °C too warm (standard lapse rate ~6.5 °C/km). The conditions page needs an elevation adjustment, clearly labeled as an estimate.
 - **Other endpoints:** `/gridpoints/SEW/152,54/forecast` (12 h text periods) and `/gridpoints/SEW/152,54/forecast/hourly`.
 - **Fixtures:** `fixtures/nws/{points,forecast,forecast-hourly,gridpoints}-snoqualmie.json`, captured 2026-11-30.
+
+## SNOTEL (NRCS AWDB REST API)
+
+- **Base:** `https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1` (confirmed via swagger, 2026-12-01). No auth.
+- **Station ID:** triplet `ID:STATE:NETWORK`, e.g. `672:WA:SNTL` = Olallie Meadows, <elevation> ft, (<lat>, <lon>).
+- **Stations:** `GET /stations?stationTriplets=...&returnStationElements=true` returns metadata and the list of sensors.
+- **Data:** `GET /data?stationTriplets=...&elements=SNWD,WTEQ,TOBS&duration=DAILY&beginDate=yyyy-MM-dd&endDate=yyyy-MM-dd`
+  - Relative dates are also allowed (`beginDate=-14&endDate=0`, in units of `duration`).
+  - Elements: SNWD = snow depth (<unit>), WTEQ = snow water equivalent (<unit>), TOBS = air temp (<unit>).
+  - Shape: `[ { stationTriplet, data: [ { stationElement: { elementCode, storedUnitCode, ... }, values: [ { date, value } ] } ] } ]`.
+  - `periodRef` defaults to `END`: daily values are stamped at the end of their period.
+  - Data is **provisional**: values can be null or revised later, so the parser must allow nulls.
+  - **Timestamps are local standard time (UTC−8, no DST)**, unlike NWS (UTC). Convert before comparing the two.
+- **Caveats:** the swagger example values are wrong in places (lat and lon are identical), so trust the fixtures over the docs.
+- **Nearby stations:** Olallie Meadows 672 (~4,010 ft), Stampede Pass, Tinkham Creek. All are well below the summits.
+- **Fixtures:** `fixtures/snotel/station-672.json`, `fixtures/snotel/daily-672.json`, captured 2026-12-01.
