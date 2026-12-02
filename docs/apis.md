@@ -29,3 +29,21 @@
 - **Caveats:** the swagger example values are wrong in places (lat and lon are identical), so trust the fixtures over the docs.
 - **Nearby stations:** Olallie Meadows 672 (~4,010 ft), Stampede Pass, Tinkham Creek. All are well below the summits.
 - **Fixtures:** `fixtures/snotel/station-672.json`, `fixtures/snotel/daily-672.json`, captured 2026-12-01.
+
+## NWAC (avalanche.org public API)
+
+- **Base:** `https://api.avalanche.org/v2/public` (verified by request, <date>). No auth.
+- **Map layer:** `GET /products/map-layer/NWAC` returns a GeoJSON FeatureCollection, one feature per zone with an overall rating.
+  - Snoqualmie Pass zone id: `<id>`. Property names: <list>.
+- **Forecast:** `GET /product?type=forecast&center_id=NWAC&zone_id=<id>` returns the full forecast.
+  - **Forecast:** `GET /product?type=forecast&center_id=NWAC&zone_id=<id>`
+  - Top-level keys: id, published_time, expires_time, product_type, status, bottom_line, hazard_discussion, weather_discussion, forecast_avalanche_problems, danger, forecast_zone, ...
+  - Times are UTC ISO 8601 (published 2026-12-01T02:00:00+00:00 = 6 PM PT the evening before; valid 24 h).
+  - **`product_type` varies:** `forecast` (with ratings) or `summary` (early/late season, no ratings), even when requesting `type=forecast`. Branch on it.
+  - `summary`: `danger: []`, `forecast_avalanche_problems: []`, `bottom_line` text only (seen 2026-12-01). Show "No rating issued", not an error.
+  - `bottom_line` / `hazard_discussion` are **HTML**: strip or sanitize before rendering.
+  - Per-band danger structure: TODO, capture a rated `forecast` once NWAC starts daily ratings.
+- **Design note:** zones split into Lower/Middle/Upper bands. Store each peak's zone id **and** its band (summits are usually Upper) and show that band's rating, not the zone's overall rating.
+- **Season:** daily forecasts only run in winter. Off-season responses still need to parse.
+- **Attribution:** link back to NWAC's forecast page wherever a rating is shown. Check NWAC/avalanche.org terms before launch.
+- **Fixtures:** `fixtures/nwac/map-layer.json`, `fixtures/nwac/forecast-snoqualmie.json`, captured <date>.
