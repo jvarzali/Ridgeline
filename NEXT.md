@@ -1,1 +1,1 @@
-Next: 0.7 — NWAC: pull Snoqualmie Pass zone forecast from avalanche.org API, save fixture.
+Next: 0.8 — Overpass natural=peak query for the test bbox; read trip report sites terms.
