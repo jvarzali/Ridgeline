@@ -1,0 +1,1922 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-07T01:10:04Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 285624652,
+  "lat": 47.3520516,
+  "lon": -121.4692104,
+  "tags": {
+    "ele": "1635.3",
+    "gnis:feature_id": "1515714",
+    "name": "Abiel Peak",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49008431",
+    "wikipedia": "en:Abiel Peak"
+  }
+},
+{
+  "type": "node",
+  "id": 285729516,
+  "lat": 47.3478998,
+  "lon": -121.4498235,
+  "tags": {
+    "ele": "1644.2",
+    "gnis:feature_id": "1527250",
+    "name": "Tinkham Peak",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49083957",
+    "wikipedia": "en:Tinkham Peak"
+  }
+},
+{
+  "type": "node",
+  "id": 285737343,
+  "lat": 47.3615424,
+  "lon": -121.4612698,
+  "tags": {
+    "ele": "1675",
+    "gnis:feature_id": "1525789",
+    "name": "Silver Peak",
+    "natural": "peak",
+    "wikidata": "Q49073997",
+    "wikipedia": "en:Silver Peak (King County, Washington)"
+  }
+},
+{
+  "type": "node",
+  "id": 288650064,
+  "lat": 47.4743070,
+  "lon": -121.3341692,
+  "tags": {
+    "ele": "1926",
+    "gnis:feature_id": "1521029",
+    "name": "Huckleberry Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49037834",
+    "wikipedia": "en:Huckleberry Mountain (Washington)"
+  }
+},
+{
+  "type": "node",
+  "id": 288650069,
+  "lat": 47.4910382,
+  "lon": -121.3013283,
+  "tags": {
+    "ele": "2280",
+    "gnis:feature_id": "1533330",
+    "name": "Lemah Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q6520994",
+    "wikipedia": "en:Lemah Mountain"
+  }
+},
+{
+  "type": "node",
+  "id": 288650725,
+  "lat": 47.5234895,
+  "lon": -121.2685305,
+  "tags": {
+    "ele": "2228",
+    "name": "Summit Chief Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49079924"
+  }
+},
+{
+  "type": "node",
+  "id": 348772249,
+  "lat": 47.3722732,
+  "lon": -121.4266522,
+  "tags": {
+    "ele": "1512",
+    "gnis:feature_id": "1517501",
+    "name": "Mount Catherine",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q6920080",
+    "wikipedia": "en:Mount Catherine (Washington)"
+  }
+},
+{
+  "type": "node",
+  "id": 348772419,
+  "lat": 47.5071238,
+  "lon": -121.2900000,
+  "tags": {
+    "ele": "2355",
+    "gnis:feature_id": "1517717",
+    "name": "Chimney Rock",
+    "natural": "peak",
+    "source": "USGS",
+    "website": "https://www.peakbagger.com/peak.aspx?pid=2143",
+    "wikidata": "Q5099405",
+    "wikipedia": "en:Chimney Rock (Washington)"
+  }
+},
+{
+  "type": "node",
+  "id": 348772501,
+  "lat": 47.4637366,
+  "lon": -121.3459698,
+  "tags": {
+    "ele": "1731",
+    "gnis:feature_id": "1515772",
+    "name": "Alaska Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49008575",
+    "wikipedia": "en:Alaska Mountain"
+  }
+},
+{
+  "type": "node",
+  "id": 348772921,
+  "lat": 47.4656723,
+  "lon": -121.3048252,
+  "tags": {
+    "ele": "1977",
+    "gnis:feature_id": "1528474",
+    "name": "Four Brothers",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49030198",
+    "wikipedia": "en:Four Brothers (Cascade Range)"
+  }
+},
+{
+  "type": "node",
+  "id": 349018339,
+  "lat": 47.5037235,
+  "lon": -121.4084280,
+  "tags": {
+    "ele": "1669",
+    "gnis:feature_id": "1524643",
+    "name": "Mount Price",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49054213"
+  }
+},
+{
+  "type": "node",
+  "id": 349018402,
+  "lat": 47.4511320,
+  "lon": -121.4608365,
+  "tags": {
+    "ele": "1768.1",
+    "gnis:feature_id": "1517015",
+    "name": "Bryant Peak",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49015939",
+    "wikipedia": "en:Bryant Peak"
+  }
+},
+{
+  "type": "node",
+  "id": 349018434,
+  "lat": 47.4987224,
+  "lon": -121.5189840,
+  "tags": {
+    "ele": "1800",
+    "gnis:feature_id": "1524627",
+    "name": "Preacher Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49064030",
+    "wikipedia": "en:Preacher Mountain"
+  }
+},
+{
+  "type": "node",
+  "id": 349018484,
+  "lat": 47.4352095,
+  "lon": -121.4692285,
+  "tags": {
+    "ele": "1646",
+    "gnis:feature_id": "1522527",
+    "name": "Low Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49047039"
+  }
+},
+{
+  "type": "node",
+  "id": 349018502,
+  "lat": 47.4390736,
+  "lon": -121.4440800,
+  "tags": {
+    "ele": "1683",
+    "gnis:feature_id": "1531437",
+    "name": "Denny Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q5259212",
+    "wikipedia": "en:Denny Mountain"
+  }
+},
+{
+  "type": "node",
+  "id": 349018525,
+  "lat": 47.4271781,
+  "lon": -121.5269350,
+  "tags": {
+    "ele": "1554",
+    "gnis:feature_id": "1524625",
+    "name": "Pratt Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49064013"
+  }
+},
+{
+  "type": "node",
+  "id": 349018582,
+  "lat": 47.4799732,
+  "lon": -121.4678758,
+  "tags": {
+    "ele": "1655",
+    "gnis:feature_id": "1528322",
+    "name": "Wright Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49091066",
+    "wikipedia": "en:Wright Mountain"
+  }
+},
+{
+  "type": "node",
+  "id": 349018644,
+  "lat": 47.4696663,
+  "lon": -121.4772863,
+  "tags": {
+    "ele": "1779",
+    "gnis:feature_id": "1525203",
+    "name": "Mount Roosevelt",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49054384",
+    "wikipedia": "en:Mount Roosevelt"
+  }
+},
+{
+  "type": "node",
+  "id": 349018654,
+  "lat": 47.4176912,
+  "lon": -121.4813533,
+  "tags": {
+    "ele": "1716",
+    "gnis:feature_id": "1520226",
+    "name": "Granite Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q5595891",
+    "wikipedia": "en:Granite Mountain (King County, Washington)"
+  }
+},
+{
+  "type": "node",
+  "id": 349018659,
+  "lat": 47.4624576,
+  "lon": -121.4782337,
+  "tags": {
+    "ele": "1907.7",
+    "gnis:feature_id": "1521553",
+    "name": "Kaleetan Peak",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49040648",
+    "wikipedia": "en:Kaleetan Peak"
+  }
+},
+{
+  "type": "node",
+  "id": 349018728,
+  "lat": 47.4723007,
+  "lon": -121.3606430,
+  "tags": {
+    "ele": "1998",
+    "gnis:feature_id": "1528448",
+    "name": "Mount Thomson",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49054845",
+    "wikipedia": "en:Mount Thomson"
+  }
+},
+{
+  "type": "node",
+  "id": 349018739,
+  "lat": 47.4628774,
+  "lon": -121.4003790,
+  "tags": {
+    "ele": "1846",
+    "gnis:feature_id": "1522581",
+    "name": "Lundin Peak",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49047195",
+    "wikipedia": "en:Lundin Peak"
+  }
+},
+{
+  "type": "node",
+  "id": 356544086,
+  "lat": 47.4410071,
+  "lon": -121.3319560,
+  "tags": {
+    "ele": "1902",
+    "gnis:feature_id": "1515838",
+    "name": "Alta Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49008667",
+    "wikipedia": "en:Alta Mountain"
+  }
+},
+{
+  "type": "node",
+  "id": 356544226,
+  "lat": 47.4156475,
+  "lon": -121.5383558,
+  "tags": {
+    "ele": "1597",
+    "gnis:feature_id": "1516116",
+    "name": "Bandera Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q4854521",
+    "wikipedia": "en:Bandera Mountain"
+  }
+},
+{
+  "type": "node",
+  "id": 356544312,
+  "lat": 47.5349754,
+  "lon": -121.3657734,
+  "tags": {
+    "ele": "2036.6",
+    "gnis:feature_id": "1516543",
+    "name": "Big Snow Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49012774",
+    "wikipedia": "en:Big Snow Mountain"
+  }
+},
+{
+  "type": "node",
+  "id": 356544539,
+  "lat": 47.4595970,
+  "lon": -121.4668911,
+  "tags": {
+    "ele": "1902",
+    "gnis:feature_id": "1517610",
+    "name": "Chair Peak",
+    "natural": "peak",
+    "source": "Washington State LIDAR",
+    "wikidata": "Q30135958",
+    "wikipedia": "en:Chair Peak (Washington)"
+  }
+},
+{
+  "type": "node",
+  "id": 356545279,
+  "lat": 47.3732903,
+  "lon": -121.4954790,
+  "tags": {
+    "ele": "1578",
+    "gnis:feature_id": "1521057",
+    "name": "Humpback Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q5941232"
+  }
+},
+{
+  "type": "node",
+  "id": 356545291,
+  "lat": 47.3831679,
+  "lon": -121.4048160,
+  "tags": {
+    "ele": "1139",
+    "gnis:feature_id": "1521105",
+    "name": "Mount Hyak",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49053150"
+  }
+},
+{
+  "type": "node",
+  "id": 356546042,
+  "lat": 47.5139668,
+  "lon": -121.2922506,
+  "tags": {
+    "ele": "2265",
+    "gnis:feature_id": "1524110",
+    "name": "Overcoat Peak",
+    "natural": "peak",
+    "source": "USGS",
+    "website": "https://www.peakbagger.com/peak.aspx?pid=2142",
+    "wikidata": "Q7113601",
+    "wikipedia": "en:Overcoat Peak"
+  }
+},
+{
+  "type": "node",
+  "id": 356546234,
+  "lat": 47.4562164,
+  "lon": -121.3891216,
+  "tags": {
+    "ele": "1795.3",
+    "gnis:feature_id": "1524951",
+    "name": "Red Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49067807",
+    "wikipedia": "en:Red Mountain (King County, Washington)"
+  }
+},
+{
+  "type": "node",
+  "id": 356546473,
+  "lat": 47.4588854,
+  "lon": -121.4164703,
+  "tags": {
+    "ele": "1913.5",
+    "gnis:feature_id": "1526019",
+    "name": "Snoqualmie Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q7548046",
+    "wikipedia": "en:Snoqualmie Mountain"
+  }
+},
+{
+  "type": "node",
+  "id": 356546764,
+  "lat": 47.4462414,
+  "lon": -121.2707021,
+  "tags": {
+    "ele": "2038",
+    "gnis:feature_id": "1527165",
+    "name": "Three Queens",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49083430",
+    "wikipedia": "en:Three Queens"
+  }
+},
+{
+  "type": "node",
+  "id": 356547169,
+  "lat": 47.4317799,
+  "lon": -121.3006500,
+  "tags": {
+    "ele": "1996",
+    "gnis:feature_id": "1529153",
+    "name": "Hibox Mountain",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49036136",
+    "wikipedia": "en:Hibox Mountain"
+  }
+},
+{
+  "type": "node",
+  "id": 1727364403,
+  "lat": 47.4811225,
+  "lon": -121.5040722,
+  "tags": {
+    "ele": "1795",
+    "name": "Caroline Peak",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 1780830748,
+  "lat": 47.5407473,
+  "lon": -121.5289680,
+  "tags": {
+    "ele": "646",
+    "name": "Stegosaurus Butte",
+    "natural": "peak",
+    "source": "local_knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 2533209840,
+  "lat": 47.5352652,
+  "lon": -121.4103248,
+  "tags": {
+    "ele": "1607",
+    "name": "Sorcery Mountain",
+    "natural": "peak",
+    "source": "local_knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 2533209841,
+  "lat": 47.5382954,
+  "lon": -121.4345060,
+  "tags": {
+    "ele": "1610",
+    "name": "Galleon Mountain",
+    "natural": "peak",
+    "source": "local_knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 2533209842,
+  "lat": 47.5471535,
+  "lon": -121.4500223,
+  "tags": {
+    "ele": "1577",
+    "name": "Floating Rock",
+    "natural": "peak",
+    "source": "local_knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 2967301662,
+  "lat": 47.5296806,
+  "lon": -121.2566659,
+  "tags": {
+    "ele": "2202",
+    "name": "Little Big Chief Mountain",
+    "natural": "peak",
+    "wikidata": "Q97355778"
+  }
+},
+{
+  "type": "node",
+  "id": 3012987620,
+  "lat": 47.4753999,
+  "lon": -121.3108993,
+  "tags": {
+    "ele": "2110",
+    "gnis:feature_id": "1517699",
+    "name": "Chikamin Peak",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49020188",
+    "wikipedia": "en:Chikamin Peak"
+  }
+},
+{
+  "type": "node",
+  "id": 3176137361,
+  "lat": 47.4525521,
+  "lon": -121.4089625,
+  "tags": {
+    "ele": "1602.6",
+    "name": "Cave Ridge",
+    "natural": "peak",
+    "source": "USGS"
+  }
+},
+{
+  "type": "node",
+  "id": 3188006416,
+  "lat": 47.4958097,
+  "lon": -121.4822816,
+  "tags": {
+    "ele": "1620",
+    "name": "Wild Dare",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 3688703843,
+  "lat": 47.5009993,
+  "lon": -121.3269473,
+  "tags": {
+    "ele": "1987",
+    "name": "Burntboot Peak",
+    "natural": "peak",
+    "wikidata": "Q97627804"
+  }
+},
+{
+  "type": "node",
+  "id": 3688728933,
+  "lat": 47.4237501,
+  "lon": -121.4921682,
+  "tags": {
+    "ele": "1697",
+    "name": "Tusk O'Granite",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 3688730677,
+  "lat": 47.4694031,
+  "lon": -121.4306790,
+  "tags": {
+    "ele": "1634",
+    "name": "Avalanche Mountain",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 3688730839,
+  "lat": 47.4591100,
+  "lon": -121.3715050,
+  "tags": {
+    "ele": "1783",
+    "name": "Collar Mountain",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 3913578075,
+  "lat": 47.4423720,
+  "lon": -121.4493137,
+  "tags": {
+    "ele": "1682",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4102374199,
+  "lat": 47.4648526,
+  "lon": -121.3636848,
+  "tags": {
+    "ele": "1807",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4102374244,
+  "lat": 47.4799177,
+  "lon": -121.3164874,
+  "tags": {
+    "ele": "2111",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4102479498,
+  "lat": 47.5084217,
+  "lon": -121.4245180,
+  "tags": {
+    "ele": "1550",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4102479561,
+  "lat": 47.5134183,
+  "lon": -121.3681730,
+  "tags": {
+    "ele": "1394",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4337927696,
+  "lat": 47.3573511,
+  "lon": -121.5214112,
+  "tags": {
+    "name": "Scout Patrol Peak",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4337927697,
+  "lat": 47.3490011,
+  "lon": -121.4993438,
+  "tags": {
+    "name": "Bearscout Peak",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4371572731,
+  "lat": 47.4430431,
+  "lon": -121.3849379,
+  "tags": {
+    "ele": "1762",
+    "gnis:feature_id": "1521610",
+    "name": "Kendall Peak",
+    "natural": "peak",
+    "source": "USGS",
+    "wikidata": "Q49041192",
+    "wikipedia": "en:Kendall Peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4499332417,
+  "lat": 47.3832976,
+  "lon": -121.3392770,
+  "tags": {
+    "ele": "1664",
+    "gnis:feature_id": "1522729",
+    "name": "Mount Margaret",
+    "natural": "peak",
+    "source": "USGS",
+    "tourism": "viewpoint",
+    "wikidata": "Q49053526",
+    "wikipedia": "en:Mount Margaret (Kittitas County, Washington)"
+  }
+},
+{
+  "type": "node",
+  "id": 4966151798,
+  "lat": 47.4592993,
+  "lon": -121.3031264,
+  "tags": {
+    "ele": "1920.24",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4966151799,
+  "lat": 47.4581011,
+  "lon": -121.2945268,
+  "tags": {
+    "ele": "1646.53",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4966151804,
+  "lat": 47.4322348,
+  "lon": -121.3724862,
+  "tags": {
+    "ele": "1658.4",
+    "ele:ft": "5441",
+    "name": "Point 5441",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 4966195742,
+  "lat": 47.4180103,
+  "lon": -121.5478138,
+  "tags": {
+    "ele": "1573",
+    "name": "Little Bandera Mountain",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5052417999,
+  "lat": 47.4512369,
+  "lon": -121.5495742,
+  "tags": {
+    "ele": "1394",
+    "name": "Dissent Point",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5052421565,
+  "lat": 47.5037722,
+  "lon": -121.4251635,
+  "tags": {
+    "ele": "1628",
+    "name": "Priceless Point",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5772292578,
+  "lat": 47.4115198,
+  "lon": -121.3448666,
+  "tags": {
+    "alt_name": "Rampart Ridge High Point",
+    "ele": "1789",
+    "ele:ft": "5870",
+    "name": "Point 5870",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 5818668986,
+  "lat": 47.4458934,
+  "lon": -121.4545203,
+  "tags": {
+    "climbing": "route_top",
+    "ele": "1708.1",
+    "gnis:feature_id": "1527075",
+    "name": "The Tooth",
+    "natural": "peak",
+    "wikidata": "Q56278189",
+    "wikipedia": "en:The Tooth (Washington)"
+  }
+},
+{
+  "type": "node",
+  "id": 6196961794,
+  "lat": 47.4485765,
+  "lon": -121.4588291,
+  "tags": {
+    "name": "Hemlock Peak",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 7695387227,
+  "lat": 47.4429863,
+  "lon": -121.4091710,
+  "tags": {
+    "ele": "1576.6",
+    "name": "Guye Peak North",
+    "natural": "peak",
+    "source": "USGS"
+  }
+},
+{
+  "type": "node",
+  "id": 9068707193,
+  "lat": 47.4054949,
+  "lon": -121.3421059,
+  "tags": {
+    "ele": "1697",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9068707198,
+  "lat": 47.4098406,
+  "lon": -121.3504100,
+  "tags": {
+    "ele": "1607",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9068775134,
+  "lat": 47.4187524,
+  "lon": -121.3442731,
+  "tags": {
+    "ele": "1736",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9171030768,
+  "lat": 47.5254437,
+  "lon": -121.2606315,
+  "tags": {
+    "ele": "2170",
+    "name": "Middle Chief Peak",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9339454841,
+  "lat": 47.4733178,
+  "lon": -121.4819468,
+  "tags": {
+    "ele": "1741",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9339454873,
+  "lat": 47.4787332,
+  "lon": -121.4914868,
+  "tags": {
+    "ele": "1620",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9339454880,
+  "lat": 47.4803490,
+  "lon": -121.5114576,
+  "tags": {
+    "ele": "1738",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9339454889,
+  "lat": 47.4851680,
+  "lon": -121.5181593,
+  "tags": {
+    "ele": "1746.5",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9339454899,
+  "lat": 47.4765498,
+  "lon": -121.5127802,
+  "tags": {
+    "ele": "1651",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9979049990,
+  "lat": 47.4584270,
+  "lon": -121.4156393,
+  "tags": {
+    "ele": "1912",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9994153172,
+  "lat": 47.4426362,
+  "lon": -121.4088470,
+  "tags": {
+    "ele": "1576.5",
+    "name": "Guye Peak Middle",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 9994153173,
+  "lat": 47.4419777,
+  "lon": -121.4089090,
+  "tags": {
+    "ele": "1575.6",
+    "name": "Guye Peak",
+    "natural": "peak",
+    "wikidata": "Q5622815",
+    "wikipedia": "en:Guye Peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614886607,
+  "lat": 47.5308503,
+  "lon": -121.5432716,
+  "tags": {
+    "ele": "1208",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614940384,
+  "lat": 47.5126356,
+  "lon": -121.4997554,
+  "tags": {
+    "ele": "1288",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614940385,
+  "lat": 47.5012283,
+  "lon": -121.4766026,
+  "tags": {
+    "ele": "1549",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614940386,
+  "lat": 47.4989523,
+  "lon": -121.4810443,
+  "tags": {
+    "ele": "1603",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614940387,
+  "lat": 47.5034317,
+  "lon": -121.4990044,
+  "tags": {
+    "ele": "1347",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614940388,
+  "lat": 47.5062437,
+  "lon": -121.5178013,
+  "tags": {
+    "ele": "1730",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614940389,
+  "lat": 47.5413965,
+  "lon": -121.4749718,
+  "tags": {
+    "ele": "1156",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614940390,
+  "lat": 47.5467557,
+  "lon": -121.4723325,
+  "tags": {
+    "ele": "1512",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614940391,
+  "lat": 47.5454956,
+  "lon": -121.4337087,
+  "tags": {
+    "ele": "1478",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614940392,
+  "lat": 47.5486676,
+  "lon": -121.4316273,
+  "tags": {
+    "ele": "1505",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614940393,
+  "lat": 47.5426277,
+  "lon": -121.4555526,
+  "tags": {
+    "ele": "1401",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614940394,
+  "lat": 47.5398067,
+  "lon": -121.4302755,
+  "tags": {
+    "ele": "1599",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614940395,
+  "lat": 47.5337261,
+  "lon": -121.4475274,
+  "tags": {
+    "ele": "1490",
+    "name": "Pumpkinseed Point",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614940396,
+  "lat": 47.5309372,
+  "lon": -121.4264560,
+  "tags": {
+    "ele": "1388",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614940397,
+  "lat": 47.5335740,
+  "lon": -121.4359564,
+  "tags": {
+    "ele": "1601",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11614940398,
+  "lat": 47.5115341,
+  "lon": -121.4026594,
+  "tags": {
+    "ele": "1491",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11615310360,
+  "lat": 47.4703422,
+  "lon": -121.4538145,
+  "tags": {
+    "ele": "1300",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11615310361,
+  "lat": 47.4741495,
+  "lon": -121.3556135,
+  "tags": {
+    "ele": "1736",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616025061,
+  "lat": 47.5103166,
+  "lon": -121.3045979,
+  "tags": {
+    "ele": "2041",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616025062,
+  "lat": 47.5068235,
+  "lon": -121.3145972,
+  "tags": {
+    "ele": "1762",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616025063,
+  "lat": 47.5014602,
+  "lon": -121.3286948,
+  "tags": {
+    "ele": "1975",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616025064,
+  "lat": 47.4981550,
+  "lon": -121.3349819,
+  "tags": {
+    "ele": "1782",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616025065,
+  "lat": 47.4935157,
+  "lon": -121.3503885,
+  "tags": {
+    "ele": "1639",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616894413,
+  "lat": 47.5498841,
+  "lon": -121.3629413,
+  "tags": {
+    "ele": "1552",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616989634,
+  "lat": 47.5368299,
+  "lon": -121.3512415,
+  "tags": {
+    "ele": "1868.7",
+    "name": "Hardscrabble Dome",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616989635,
+  "lat": 47.5399099,
+  "lon": -121.3429078,
+  "tags": {
+    "ele": "1830.6",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616990042,
+  "lat": 47.5373478,
+  "lon": -121.3328227,
+  "tags": {
+    "ele": "1799.5",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616990043,
+  "lat": 47.5392246,
+  "lon": -121.3359408,
+  "tags": {
+    "ele": "1853.2",
+    "name": "Wild Snow Mountain",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616990044,
+  "lat": 47.5428142,
+  "lon": -121.3539438,
+  "tags": {
+    "ele": "1709.3",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616990045,
+  "lat": 47.5463067,
+  "lon": -121.3696146,
+  "tags": {
+    "ele": "1700",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616990047,
+  "lat": 47.5264602,
+  "lon": -121.3000703,
+  "tags": {
+    "ele": "1928",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616990048,
+  "lat": 47.5209250,
+  "lon": -121.3038254,
+  "tags": {
+    "ele": "1823",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616990049,
+  "lat": 47.5208815,
+  "lon": -121.2981606,
+  "tags": {
+    "ele": "2033",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616990050,
+  "lat": 47.5288364,
+  "lon": -121.2798143,
+  "tags": {
+    "ele": "1967",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616990051,
+  "lat": 47.5244606,
+  "lon": -121.2794924,
+  "tags": {
+    "ele": "2036",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11616990055,
+  "lat": 47.5479289,
+  "lon": -121.3095975,
+  "tags": {
+    "ele": "1803",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11617211008,
+  "lat": 47.5247722,
+  "lon": -121.3396946,
+  "tags": {
+    "ele": "1703.3",
+    "name": "Hardscrabble Peak",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11617211009,
+  "lat": 47.5171862,
+  "lon": -121.2514258,
+  "tags": {
+    "ele": "1643",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11617715485,
+  "lat": 47.4816184,
+  "lon": -121.4880717,
+  "tags": {
+    "ele": "1476",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11617730761,
+  "lat": 47.4551426,
+  "lon": -121.4767098,
+  "tags": {
+    "ele": "1737",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11618789176,
+  "lat": 47.4374641,
+  "lon": -121.4277220,
+  "tags": {
+    "ele": "1407",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11618857028,
+  "lat": 47.3807206,
+  "lon": -121.4896381,
+  "tags": {
+    "ele": "1488",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11618857030,
+  "lat": 47.4132421,
+  "lon": -121.5320867,
+  "tags": {
+    "ele": "1540",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11618976956,
+  "lat": 47.4561546,
+  "lon": -121.3547015,
+  "tags": {
+    "ele": "1435",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11618976957,
+  "lat": 47.4403014,
+  "lon": -121.3624370,
+  "tags": {
+    "ele": "1433",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11618976958,
+  "lat": 47.4314187,
+  "lon": -121.3635528,
+  "tags": {
+    "ele": "1325",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11618976959,
+  "lat": 47.4192751,
+  "lon": -121.3290918,
+  "tags": {
+    "ele": "1457",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11618976960,
+  "lat": 47.4006586,
+  "lon": -121.3500720,
+  "tags": {
+    "name": "Dungeon Peak",
+    "natural": "peak",
+    "wikidata": "Q85757916"
+  }
+},
+{
+  "type": "node",
+  "id": 11618976965,
+  "lat": 47.4109188,
+  "lon": -121.3443053,
+  "tags": {
+    "ele": "1789",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11618976968,
+  "lat": 47.4298655,
+  "lon": -121.3242746,
+  "tags": {
+    "ele": "1617",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11618976970,
+  "lat": 47.4528610,
+  "lon": -121.3100052,
+  "tags": {
+    "ele": "1784",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092201,
+  "lat": 47.3834303,
+  "lon": -121.2749219,
+  "tags": {
+    "ele": "1175",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092202,
+  "lat": 47.3946453,
+  "lon": -121.3175154,
+  "tags": {
+    "ele": "1147",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092203,
+  "lat": 47.3903020,
+  "lon": -121.3049627,
+  "tags": {
+    "ele": "1509",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092204,
+  "lat": 47.3866846,
+  "lon": -121.2911439,
+  "tags": {
+    "ele": "1525",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092205,
+  "lat": 47.3832923,
+  "lon": -121.3012719,
+  "tags": {
+    "ele": "1567",
+    "name": "Ugly Duckling",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092206,
+  "lat": 47.3736661,
+  "lon": -121.3089216,
+  "tags": {
+    "ele": "1222",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092207,
+  "lat": 47.3736661,
+  "lon": -121.2703514,
+  "tags": {
+    "ele": "1062",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092208,
+  "lat": 47.3851011,
+  "lon": -121.2541938,
+  "tags": {
+    "ele": "1217",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092209,
+  "lat": 47.4015300,
+  "lon": -121.2655664,
+  "tags": {
+    "ele": "1343",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092210,
+  "lat": 47.4085155,
+  "lon": -121.2665320,
+  "tags": {
+    "ele": "1546",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092211,
+  "lat": 47.4109115,
+  "lon": -121.3263238,
+  "tags": {
+    "ele": "1501",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092212,
+  "lat": 47.4100257,
+  "lon": -121.3041365,
+  "tags": {
+    "ele": "1427",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092214,
+  "lat": 47.4137503,
+  "lon": -121.3316560,
+  "tags": {
+    "ele": "1638",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092215,
+  "lat": 47.4059959,
+  "lon": -121.3313878,
+  "tags": {
+    "ele": "1417",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092216,
+  "lat": 47.3954587,
+  "lon": -121.3350678,
+  "tags": {
+    "ele": "1709",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092217,
+  "lat": 47.3742401,
+  "lon": -121.3379860,
+  "tags": {
+    "ele": "1574",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619092218,
+  "lat": 47.3853844,
+  "lon": -121.3221717,
+  "tags": {
+    "ele": "1583",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619509725,
+  "lat": 47.3596268,
+  "lon": -121.2737739,
+  "tags": {
+    "ele": "1006",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619509726,
+  "lat": 47.3563781,
+  "lon": -121.3593042,
+  "tags": {
+    "ele": "1157",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619509727,
+  "lat": 47.3318571,
+  "lon": -121.2937618,
+  "tags": {
+    "ele": "1367",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619509732,
+  "lat": 47.3670248,
+  "lon": -121.3187600,
+  "tags": {
+    "ele": "1527",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619509739,
+  "lat": 47.3428432,
+  "lon": -121.3000274,
+  "tags": {
+    "ele": "1570",
+    "name": "Keechelus Ridge",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11619509744,
+  "lat": 47.3371069,
+  "lon": -121.2864018,
+  "tags": {
+    "ele": "1484",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11620218221,
+  "lat": 47.4530786,
+  "lon": -121.2577558,
+  "tags": {
+    "ele": "1329",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11620218222,
+  "lat": 47.4540508,
+  "lon": -121.2803936,
+  "tags": {
+    "ele": "1599",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11620218223,
+  "lat": 47.4660196,
+  "lon": -121.2892556,
+  "tags": {
+    "ele": "1535",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11620218224,
+  "lat": 47.4716476,
+  "lon": -121.2953925,
+  "tags": {
+    "ele": "1617",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11620218225,
+  "lat": 47.4722713,
+  "lon": -121.2802005,
+  "tags": {
+    "ele": "1664",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11620218226,
+  "lat": 47.4788703,
+  "lon": -121.2877751,
+  "tags": {
+    "ele": "1727",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11620218227,
+  "lat": 47.4434579,
+  "lon": -121.2626159,
+  "tags": {
+    "ele": "1899",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11620218228,
+  "lat": 47.4469625,
+  "lon": -121.2803507,
+  "tags": {
+    "ele": "1878",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11620267703,
+  "lat": 47.5065989,
+  "lon": -121.2528849,
+  "tags": {
+    "ele": "1818",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 11986953380,
+  "lat": 47.4470935,
+  "lon": -121.4560387,
+  "tags": {
+    "climbing": "route_top",
+    "ele": "1635",
+    "name": "The Fang",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 12123484809,
+  "lat": 47.4578377,
+  "lon": -121.4637874,
+  "tags": {
+    "ele": "1805.3",
+    "natural": "peak",
+    "source": "Washington State LIDAR"
+  }
+},
+{
+  "type": "node",
+  "id": 13011986630,
+  "lat": 47.4601772,
+  "lon": -121.4100365,
+  "tags": {
+    "ele": "1886.7",
+    "name": "Snow Dome",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 13011986631,
+  "lat": 47.4587765,
+  "lon": -121.4142989,
+  "tags": {
+    "ele": "1914.57",
+    "name": "Snoqualmie Mountain East",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 13011986661,
+  "lat": 47.3492408,
+  "lon": -121.4547600,
+  "tags": {
+    "ele": "1645.3",
+    "name": "Tinkham West Peak",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 13825672125,
+  "lat": 47.4243710,
+  "lon": -121.2833677,
+  "tags": {
+    "ele": "1838",
+    "name": "Lobox Mountain",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 14156435638,
+  "lat": 47.5238828,
+  "lon": -121.3431318,
+  "tags": {
+    "ele": "1695",
+    "name": "Katie Bell",
+    "natural": "peak"
+  }
+},
+{
+  "type": "node",
+  "id": 14160327811,
+  "lat": 47.5092648,
+  "lon": -121.2859164,
+  "tags": {
+    "ele": "2327",
+    "name": "Chimney Rock (North Peak)",
+    "natural": "peak"
+  }
+}
+
+  ]
+}

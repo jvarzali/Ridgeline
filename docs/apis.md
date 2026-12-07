@@ -10,7 +10,7 @@
   - Times are ISO 8601 *intervals*, e.g. `2026-11-30T13:00:00+00:00/PT1H`: a start time (UTC) plus a duration. Durations vary by field and period (PT1H, PT3H, ...), so the parser must expand each interval into hours.
   - `skyCover` is in `wmoUnit:percent`.
   - Grid cell elevation: 940.9 m (`wmoUnit:m`). **This is the average for a 2.5 km cell, not a summit.**
-  - Snoqualmie Mountain (~1,945 m summit) → grid `SEW <x>,<y>`, cell elevation 1,482 m: forecast is ~460 m below the summit, so temperatures may be ~3 °C too warm (standard lapse rate ~6.5 °C/km). The conditions page needs an elevation adjustment, clearly labeled as an estimate.
+  - Snoqualmie Mountain (1,913.5 m summit, per OSM) → grid `SEW <x>,<y>`, cell elevation 1,482 m: forecast is ~430 m below the summit, so temperatures may be ~2.8 °C too warm (standard lapse rate ~6.5 °C/km).
 - **Other endpoints:** `/gridpoints/SEW/152,54/forecast` (12 h text periods) and `/gridpoints/SEW/152,54/forecast/hourly`.
 - **Fixtures:** `fixtures/nws/{points,forecast,forecast-hourly,gridpoints}-snoqualmie.json`, captured 2026-11-30.
 
@@ -46,4 +46,23 @@
 - **Design note:** zones split into Lower/Middle/Upper bands. Store each peak's zone id **and** its band (summits are usually Upper) and show that band's rating, not the zone's overall rating.
 - **Season:** daily forecasts only run in winter. Off-season responses still need to parse.
 - **Attribution:** link back to NWAC's forecast page wherever a rating is shown. Check NWAC/avalanche.org terms before launch.
-- **Fixtures:** `fixtures/nwac/map-layer.json`, `fixtures/nwac/forecast-snoqualmie.json`, captured <date>.
+- **Fixtures:** `fixtures/nwac/map-layer.json`, `fixtures/nwac/forecast-snoqualmie.json`, captured <date>
+
+## OpenStreetMap (Overpass API)
+
+- **Endpoint:** `POST https://overpass-api.de/api/interpreter` with `data=<Overpass QL>`. No auth; shared public server with usage limits, so cache results and don't poll.
+- **Query file:** `fixtures/osm/peaks-snoqualmie.overpassql`. Bbox order is **south, west, north, east**.
+- **Test area bbox:** S 47.30, W -121.55, N 47.55, E -121.25 (also used for the DEM in 0.9).
+- **Findings (<date>):** <N> peaks, <N> named, <N> with `ele`. `ele` is a free-form string: <what you saw>. Snoqualmie Mtn ele = <value>.
+- **Implications:** seed named peaks only; parse `ele` to a number with Zod (reject or flag unparseable values); hand-check everything (4.3–4.5).
+- **License:** ODbL. Show "© OpenStreetMap contributors" in the app.
+
+## Trip reports
+
+| Site | Terms allow scraping? | Decision | Link pattern |
+| --- | --- | --- | --- |
+| WTA | robots.txt allows crawling; terms on reuse not confirmed | Link-out | Hike page (trip reports listed there) |
+| PeakBagger | Unclear, couldn't find terms | Link-out | Peak page |
+| The Mountaineers | Unclear, couldn't find terms | Link-out | Route/place page |
+
+Decision (2026-12-06): link-outs only for all sites. robots.txt permission ≠ permission to reuse user-written content. Revisit only with explicit permission (e.g. email WTA).
